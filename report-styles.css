@@ -1,0 +1,523 @@
+/* ============================================
+   ExpenseTrack Pro - Report Styles
+   For PDF and CSV Reports
+   Version: 1.0
+   ============================================ */
+
+/* ============================================
+   Global Report Styles
+   ============================================ */
+.report-container {
+    font-family: 'Helvetica', 'Arial', sans-serif;
+    line-height: 1.5;
+    color: #1e293b;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    background: #ffffff;
+}
+
+/* ============================================
+   Report Header
+   ============================================ */
+.report-header {
+    text-align: center;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #e2e8f0;
+}
+
+.report-title {
+    font-size: 28px;
+    font-weight: bold;
+    color: #1e293b;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.report-subtitle {
+    font-size: 16px;
+    color: #64748b;
+    margin-bottom: 5px;
+}
+
+.report-date {
+    font-size: 12px;
+    color: #94a3b8;
+    margin-top: 10px;
+}
+
+/* ============================================
+   Report Info Section
+   ============================================ */
+.report-info {
+    background: #f8fafc;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    border-left: 4px solid #4361ee;
+}
+
+.info-row {
+    display: flex;
+    margin-bottom: 8px;
+    font-size: 13px;
+}
+
+.info-label {
+    font-weight: bold;
+    width: 120px;
+    color: #475569;
+}
+
+.info-value {
+    color: #1e293b;
+    flex: 1;
+}
+
+/* ============================================
+   Section Headers
+   ============================================ */
+.section-title {
+    font-size: 20px;
+    font-weight: bold;
+    color: #1e293b;
+    margin: 25px 0 15px 0;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #e2e8f0;
+}
+
+.section-subtitle {
+    font-size: 16px;
+    font-weight: 600;
+    color: #334155;
+    margin: 20px 0 12px 0;
+    background: #f1f5f9;
+    padding: 8px 12px;
+    border-radius: 6px;
+}
+
+/* ============================================
+   Summary Cards
+   ============================================ */
+.summary-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.summary-card {
+    background: linear-gradient(135deg, #f8fafc 0%, #ffffff 100%);
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.summary-card h4 {
+    font-size: 12px;
+    color: #64748b;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.summary-card .value {
+    font-size: 24px;
+    font-weight: bold;
+    color: #1e293b;
+}
+
+.summary-card .trend-up {
+    color: #10b981;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.summary-card .trend-down {
+    color: #ef4444;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+/* ============================================
+   Tables
+   ============================================ */
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    font-size: 12px;
+}
+
+.data-table th {
+    background: #f1f5f9;
+    color: #1e293b;
+    font-weight: 600;
+    padding: 12px 10px;
+    text-align: left;
+    border-bottom: 2px solid #e2e8f0;
+    font-size: 12px;
+}
+
+.data-table td {
+    padding: 10px;
+    border-bottom: 1px solid #e2e8f0;
+    color: #334155;
+}
+
+.data-table tr:last-child td {
+    border-bottom: none;
+}
+
+.data-table tr:hover {
+    background: #f8fafc;
+}
+
+/* Table Alignment */
+.data-table .text-right {
+    text-align: right;
+}
+
+.data-table .text-center {
+    text-align: center;
+}
+
+.data-table .text-left {
+    text-align: left;
+}
+
+/* Amount Column Styling */
+.data-table .amount {
+    font-weight: 600;
+    color: #059669;
+    text-align: right;
+}
+
+.data-table .amount-negative {
+    color: #dc2626;
+    text-align: right;
+}
+
+/* Category Badge */
+.category-badge {
+    display: inline-block;
+    padding: 4px 8px;
+    background: #e0f2fe;
+    color: #0284c7;
+    border-radius: 12px;
+    font-size: 11px;
+    font-weight: 500;
+}
+
+/* Status Badges */
+.status-badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.status-synced {
+    background: #d1fae5;
+    color: #065f46;
+}
+
+.status-pending {
+    background: #fed7aa;
+    color: #9a3412;
+}
+
+.status-success {
+    background: #d1fae5;
+    color: #065f46;
+}
+
+.status-warning {
+    background: #fed7aa;
+    color: #9a3412;
+}
+
+.status-danger {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+/* ============================================
+   Category Breakdown Section
+   ============================================ */
+.category-breakdown {
+    margin-bottom: 25px;
+}
+
+.category-item {
+    display: flex;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.category-name {
+    width: 200px;
+    font-weight: 500;
+    color: #1e293b;
+}
+
+.category-bar {
+    flex: 1;
+    height: 8px;
+    background: #e2e8f0;
+    border-radius: 4px;
+    overflow: hidden;
+    margin: 0 15px;
+}
+
+.category-bar-fill {
+    height: 100%;
+    background: #4361ee;
+    border-radius: 4px;
+    transition: width 0.3s ease;
+}
+
+.category-amount {
+    width: 120px;
+    text-align: right;
+    font-weight: 600;
+    color: #1e293b;
+}
+
+.category-percent {
+    width: 60px;
+    text-align: right;
+    color: #64748b;
+    font-size: 12px;
+}
+
+/* ============================================
+   Payment Methods Section
+   ============================================ */
+.payment-methods {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.payment-method-card {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 15px;
+}
+
+.payment-method-name {
+    font-weight: 600;
+    color: #1e293b;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.payment-method-amount {
+    font-size: 20px;
+    font-weight: bold;
+    color: #4361ee;
+}
+
+.payment-method-icon {
+    font-size: 24px;
+    margin-right: 10px;
+}
+
+/* ============================================
+   Daily Breakdown
+   ============================================ */
+.daily-breakdown {
+    margin-top: 20px;
+}
+
+.daily-item {
+    display: flex;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.daily-date {
+    width: 100px;
+    font-weight: 500;
+    color: #1e293b;
+}
+
+.daily-amount {
+    width: 120px;
+    text-align: right;
+    font-weight: 600;
+    color: #059669;
+}
+
+.daily-count {
+    width: 80px;
+    text-align: center;
+    color: #64748b;
+}
+
+/* ============================================
+   Footer
+   ============================================ */
+.report-footer {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #e2e8f0;
+    text-align: center;
+    font-size: 10px;
+    color: #94a3b8;
+}
+
+/* ============================================
+   Page Break Control
+   ============================================ */
+.page-break {
+    page-break-before: always;
+}
+
+.no-break {
+    page-break-inside: avoid;
+}
+
+/* ============================================
+   Color Variables
+   ============================================ */
+:root {
+    --primary-color: #4361ee;
+    --secondary-color: #7209b7;
+    --success-color: #10b981;
+    --danger-color: #ef4444;
+    --warning-color: #f59e0b;
+    --info-color: #3b82f6;
+    --dark-color: #1e293b;
+    --gray-color: #64748b;
+    --light-gray: #f1f5f9;
+    --border-color: #e2e8f0;
+}
+
+/* ============================================
+   Zebra Striping for Tables
+   ============================================ */
+.data-table tbody tr:nth-child(even) {
+    background: #fafafa;
+}
+
+/* ============================================
+   Highlight Important Data
+   ============================================ */
+.highlight {
+    background: #fef3c7;
+    font-weight: bold;
+}
+
+.total-row {
+    background: #f1f5f9;
+    font-weight: bold;
+    border-top: 2px solid #e2e8f0;
+}
+
+/* ============================================
+   Chart Container (for embedded charts)
+   ============================================ */
+.chart-container {
+    margin: 20px 0;
+    text-align: center;
+}
+
+.chart-image {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ============================================
+   Watermark (optional)
+   ============================================ */
+.watermark {
+    position: fixed;
+    opacity: 0.05;
+    font-size: 80px;
+    transform: rotate(-45deg);
+    pointer-events: none;
+    z-index: 1000;
+}
+
+/* ============================================
+   Print Styles (for PDF)
+   ============================================ */
+@media print {
+    body {
+        background: white;
+        margin: 0;
+        padding: 0.5in;
+    }
+    
+    .report-container {
+        margin: 0;
+        padding: 0;
+    }
+    
+    .page-break {
+        page-break-before: always;
+    }
+    
+    .no-break {
+        page-break-inside: avoid;
+    }
+    
+    .data-table tr {
+        page-break-inside: avoid;
+    }
+    
+    .data-table td, 
+    .data-table th {
+        page-break-inside: avoid;
+    }
+    
+    a {
+        text-decoration: none;
+        color: black;
+    }
+}
+
+/* ============================================
+   Responsive Design for Screen View
+   ============================================ */
+@media screen and (max-width: 768px) {
+    .report-container {
+        padding: 10px;
+    }
+    
+    .report-title {
+        font-size: 20px;
+    }
+    
+    .summary-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .data-table {
+        font-size: 10px;
+    }
+    
+    .data-table th,
+    .data-table td {
+        padding: 6px 4px;
+    }
+    
+    .category-name {
+        width: 120px;
+    }
+    
+    .daily-date {
+        width: 80px;
+    }
+}

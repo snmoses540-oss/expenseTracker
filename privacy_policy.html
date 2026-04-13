@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Privacy Policy</title>
+     <!-- Favicon --> 
+<link rel="icon" type="image/png" href="E:\Android\IS Project\expense_tracker\images\favicon\favicon.avif"> 
+
+<!-- You can also add multiple sizes for better device support --> 
+<link rel="apple-touch-icon" sizes="180x180" href="E:\Android\IS Project\expense_tracker\images\favicon\favicon.avif">
+ <link rel="icon" type="image/png" sizes="32x32" href="E:\Android\IS Project\expense_tracker\images\favicon\favicon.avif"> 
+<link rel="icon" type="image/png" sizes="16x16" href="E:\Android\IS Project\expense_tracker\images\favicon\favicon.avif">
+    <style>
+        /* General page styling */
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background-color: #f9fafc;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+
+        /* Header */
+        .page-header {
+            background: linear-gradient(90deg, #004aad, #0078d7);
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* Container */
+        .policy-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            padding: 30px;
+        }
+
+        /* Cards */
+        .policy-card {
+            background: white;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .policy-card h2 {
+            color: #004aad;
+            margin-bottom: 10px;
+        }
+
+        .policy-card p {
+            line-height: 1.6;
+        }
+
+        
+    /* Nav Menu Styling */
+    nav a {
+      color: #333;
+      text-decoration: none;
+      font-weight: 500;
+      position: relative;
+      transition: color 0.3s ease, transform 0.3s ease;
+    }
+
+    /* Hover Effects */
+    nav a::after {
+      content: "";
+      position: absolute;
+      width: 0;
+      height: 2px;
+      bottom: -4px;
+      left: 0;
+      background-color: #004aad;
+      transition: width 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #0078d7;
+      transform: scale(1.1);
+    }
+
+    nav a:hover::after {
+      width: 100%;
+    }
+
+    /* Scroll Animations for Header */
+    header.scrolled-down {
+      animation: slideDown 0.6s ease forwards;
+    }
+
+    header.scrolled-up {
+      animation: slideUp 0.6s ease forwards;
+    }
+
+    @keyframes slideDown {
+      from {
+        transform: translateY(-20px);
+        opacity: 0.9;
+      }
+
+      to {
+        transform: translateY(0);
+        opacity: 1;
+      }
+    }
+
+    @keyframes slideUp {
+      from {
+        transform: translateY(20px);
+        opacity: 0.9;
+      }
+
+      to {
+        transform: translateY(0);
+        opacity: 1;
+      }
+    }
+
+
+    /* Search Bar */
+    .search-bar {
+      position: relative;
+    }
+
+    .search-bar input {
+      padding: 0.5rem 1rem;
+      border: 1px solid #ccc;
+      border-radius: 20px;
+      transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .search-bar input:focus {
+      border-color: #004aad;
+      box-shadow: 0 0 6px #004aad;
+      outline: none;
+    }
+
+    .search-dropdown {
+      position: absolute;
+      top: 110%;
+      left: 0;
+      right: 0;
+      background: #fff;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      display: none;
+      z-index: 200;
+    }
+
+    .search-dropdown p {
+      margin: 0;
+      padding: 0.6rem 1rem;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .search-dropdown p:hover {
+      background: #eef9f0;
+    }
+
+    /* Animations */
+    .section {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+
+    .section.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+      }
+
+      to {
+        opacity: 1;
+      }
+    }
+
+    @keyframes gradientShift {
+      0% {
+        background-position: 0% 50%;
+      }
+
+      50% {
+        background-position: 100% 50%;
+      }
+
+      100% {
+        background-position: 0% 50%;
+      }
+    }
+
+    @keyframes slideDown {
+      from {
+        transform: translateY(-20px);
+        opacity: 0.9;
+      }
+
+      to {
+        transform: translateY(0);
+        opacity: 1;
+      }
+    }
+
+    @keyframes slideUp {
+      from {
+        transform: translateY(20px);
+        opacity: 0.9;
+      }
+
+      to {
+        transform: translateY(0);
+        opacity: 1;
+      }
+    }
+
+        /* Hover effect */
+        .policy-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+        }
+
+        /* Back to Home button (floating) */
+        .back-link {
+            display: inline-block;
+            margin: 20px auto;
+            background: #004aad;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background 0.3s ease;
+            text-align: center;
+        }
+
+        .back-link:hover {
+            background: #0078d7;
+        }
+
+        /* Footer styling (consistent with home page) */
+        
+        .footer {
+            background:  #004aad;
+            border-top: 1px solid #ddd;
+            color: #e2e8f0;
+            padding: 4rem 2rem 1.5rem;
+            margin-top: 4rem;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+
+        .footer-container {
+            max-width: 1200px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 2rem;
+        }
+
+        .footer h2 {
+            color: white;
+            margin-bottom: 1rem;
+        }
+
+        .footer h4 {
+            margin-bottom: 1rem;
+            color: #ffffff;
+        }
+
+        .footer p {
+            font-size: 0.9rem;
+            line-height: 1.6;
+            color: #cbd5e1;
+        }
+
+        .footer a {
+            display: block;
+            color: #cbd5e1;
+            text-decoration: none;
+            margin-bottom: 0.6rem;
+            font-size: 0.9rem;
+            transition: 0.3s ease;
+        }
+
+        .footer a:hover {
+            color: #00c6ff;
+            transform: translateX(4px);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            margin-top: 2.5rem;
+            padding-top: 1.2rem;
+            text-align: center;
+            font-size: 0.85rem;
+            color: #94a3b8;
+        }
+
+        .footer {
+            animation: fadeUp 0.6s ease forwards;
+        }
+
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        body.dark .footer {
+            background: #020617;
+        }
+
+        body.dark .footer a:hover {
+            color: #38bdf8;
+        }
+
+
+        .links a {
+            display: block;
+            color: #cbd5e1;
+            text-decoration: none;
+            margin-bottom: 0.6rem;
+            font-size: 0.9rem;
+            transition: 0.3s ease;
+        }
+
+        .links a:hover {
+            color: #00c6ff;
+            transform: translateX(4px);
+        }
+
+    </style>
+
+</head>
+<body>
+
+    <!-- Header -->
+  <header>
+
+    <div class="logo"> <img src="data:image/png;base64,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" width="250"
+        height="150" alt="Company logo" class="logo"><a href=""></a></div>
+
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="features.html">Features</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="explore.html">Explore</a>
+      <a href="language_currency.html">Language & Currency</a>
+      <a href="help.html">Help Center</a>
+      <div class="search-bar">
+        <input type="text" id="searchInput" placeholder="Search...">
+        <div id="searchDropdown" class="search-dropdown"></div>
+      </div>
+    </nav>
+    <div class="cta">
+      <button onclick="window.location.href='login.php'">Login</button>
+    </div>
+
+  </header>
+    <header class="page-header">
+        <h1>Expense Tracker Privacy Policy</h1>
+    </header>
+
+    <main class="policy-container">
+        <section class="policy-card">
+            <h2>Information We Collect</h2>
+            <p>We collect account details, transaction records, and complaints to provide secure and personalized services.</p>
+        </section>
+
+        <section class="policy-card">
+            <h2>How We Use Your Data</h2>
+            <p>Your data is used to manage accounts, track expenses, resolve complaints, and improve system performance.</p>
+        </section>
+
+        <section class="policy-card">
+            <h2>Data Sharing</h2>
+            <p>We do not sell your data. Information is only shared with trusted partners when necessary for compliance or service delivery.</p>
+        </section>
+
+        <section class="policy-card">
+            <h2>Data Protection</h2>
+            <p>We use encryption, role-based access, and audit logs to protect your information from unauthorized access.</p>
+        </section>
+
+        <section class="policy-card">
+            <h2>User Rights</h2>
+            <p>You can request access, correction, or deletion of your data at any time. We respect your privacy rights fully.</p>
+        </section>
+
+        <section class="policy-card">
+            <h2>Retention Policy</h2>
+            <p>Data is retained only as long as necessary for service provision and compliance with legal obligations.</p>
+        </section>
+
+        <section class="policy-card">
+            <h2>Contact Us</h2>
+            <p>If you have questions about privacy, email us at <a href="mailto:snmoses540@gmail.com">snmoses540@gmail.com</a>.</p>
+        </section>
+    </main>
+
+    <!-- Floating Back to Home button -->
+    <div style="text-align:center;">
+        <a href="E:\Android\IS Project\expense_tracker\Frontend\home.html" class="back-link">⬅ Back to Home</a>
+    </div>
+
+    <!-- Footer -->
+    <!-- Footer -->
+  <footer class="footer">
+        <div class="footer-container">
+
+            <!-- Brand -->
+            <div class="footer-brand">
+                <h2>ExpenseTracker</h2>
+                <p>Smart expense management for individuals and SMEs.
+                    Secure, reliable, and built for growth.</p>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="#">Dashboard</a>
+                <a href="#">Reports</a>
+                <a href="#">Categories</a>
+                <a href="#">Support</a>
+            </div>
+
+            <!-- Resources -->
+            <div class="footer-links">
+                <h4>Resources</h4>
+
+                <div class="links">
+                    <a href="security_trust.html">Security & Trust</a>
+                    <a href="privacy_policy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms of Service</a>
+                </div>
+
+            </div>
+
+            <!-- Contact -->
+            <div class="footer-contact">
+                <h4>Contact</h4>
+                <p>Email: support@expensetracker.com</p>
+                <p>Phone: +254 700 000 000</p>
+                <p>Nairobi, Kenya</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy;
+                <?php echo date("Y"); ?> ExpenseTracker. All Rights Reserved.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+  <script>
+    function openModal(id) { document.getElementById(id).style.display = 'flex'; }
+    function closeModal(id) { document.getElementById(id).style.display = 'none'; }
+    window.onclick = function (event) {
+      document.querySelectorAll('.modal').forEach(modal => {
+        if (event.target === modal) modal.style.display = 'none';
+      });
+    }
+
+    // Handle login with backend
+    async function handleLogin(event) {
+      event.preventDefault();
+      const email = event.target.email.value;
+      const password = event.target.password.value;
+
+      try {
+        const res = await fetch("http://localhost:5000/api/auth/login", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ email, password })
+        });
+
+        const data = await res.json();
+
+        if (res.ok && data.message === "Login successful") {
+          localStorage.setItem("token", data.token);
+          localStorage.setItem("userRole", data.user.role);
+
+          if (data.user.role === "Admin") {
+            window.location.href = "admin.html";
+          } else if (data.user.role === "Regulator") {
+            window.location.href = "regulator.html";
+          } else {
+            window.location.href = "dashboard.html";
+          }
+        } else {
+          document.getElementById("loginError").style.display = "block";
+        }
+      } catch (error) {
+        console.error("Login error:", error);
+        document.getElementById("loginError").style.display = "block";
+      }
+    }
+
+    
+
+    // Search bar dropdown
+    const searchInput = document.getElementById("searchInput");
+    const searchDropdown = document.getElementById("searchDropdown");
+
+    const suggestions = {
+      "Dashboard": "#dashboard",
+      "Reports": "#reports",
+      "Expenses": "#expenses",
+      "Notifications": "#notifications",
+      "Features": "#features",
+      "FAQ": "#faq",
+      "Impact": "#impact",
+      "Purpose": "#purpose",
+      "Contact": "contact.html",
+      "Privacy Policy": "privacy_policy.html",
+      "Security & Trust": "security_trust.html",
+      "Terms of Service": "terms.html"
+    };
+
+    searchInput.addEventListener("input", () => {
+      const query = searchInput.value.toLowerCase();
+      searchDropdown.innerHTML = "";
+      if (query) {
+        const filtered = Object.keys(suggestions).filter(item => item.toLowerCase().includes(query));
+        filtered.forEach(item => {
+          const p = document.createElement("p");
+          p.textContent = item;
+          p.onclick = () => {
+            window.location.href = suggestions[item];
+            searchDropdown.style.display = "none";
+          };
+          searchDropdown.appendChild(p);
+        });
+        searchDropdown.style.display = filtered.length ? "block" : "none";
+      } else {
+        searchDropdown.style.display = "none";
+      }
+    });
+
+    // Section reveal on scroll
+    const sections = document.querySelectorAll("section");
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+        }
+      });
+    }, { threshold: 0.2 });
+    sections.forEach(section => observer.observe(section));
+
+    // Nav menu scroll animation
+    let lastScroll = 0;
+    window.addEventListener("scroll", () => {
+      const currentScroll = window.pageYOffset;
+      const header = document.querySelector("header");
+      if (currentScroll > lastScroll) {
+        header.classList.remove("scrolled-up");
+        header.classList.add("scrolled-down");
+      } else {
+        header.classList.remove("scrolled-down");
+        header.classList.add("scrolled-up");
+      }
+      lastScroll = currentScroll;
+    });
+
+    
+  </script>
+
+
+</body>
+</html>

@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Security & Trust</title>
+     <!-- Favicon --> 
+<link rel="icon" type="image/png" href="E:\Android\IS Project\expense_tracker\images\favicon\favicon.avif"> 
+
+<!-- You can also add multiple sizes for better device support --> 
+<link rel="apple-touch-icon" sizes="180x180" href="E:\Android\IS Project\expense_tracker\images\favicon\favicon.avif">
+ <link rel="icon" type="image/png" sizes="32x32" href="E:\Android\IS Project\expense_tracker\images\favicon\favicon.avif"> 
+<link rel="icon" type="image/png" sizes="16x16" href="E:\Android\IS Project\expense_tracker\images\favicon\favicon.avif">
+    <style>
+        /* General page styling */
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background-color: #f9fafc;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+
+        /* Header */
+        .page-header {
+            background: linear-gradient(90deg, #004aad, #0078d7);
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* Container */
+        .trust-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            padding: 30px;
+        }
+
+        /* Cards */
+        .trust-card {
+            background: white;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .trust-card h2 {
+            color: #004aad;
+            margin-bottom: 10px;
+        }
+
+        .trust-card p {
+            line-height: 1.6;
+        }
+
+        /* Hover effect */
+        .trust-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+        }
+
+        /* Back to Home button (floating) */
+        .back-link {
+            display: inline-block;
+            margin: 20px auto;
+            background: #004aad;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background 0.3s ease;
+            text-align: center;
+        }
+
+        .back-link:hover {
+            background: #0078d7;
+        }
+
+        /* Footer styling (consistent with home page) */
+        .site-footer {
+            background: #004aad;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        .site-footer .footer-content {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .site-footer p {
+            margin: 8px 0;
+            font-size: 14px;
+        }
+
+         .footer {
+            background:  #004aad;
+            border-top: 1px solid #ddd;
+            color: #e2e8f0;
+            padding: 4rem 2rem 1.5rem;
+            margin-top: 4rem;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+
+        .footer-container {
+            max-width: 1200px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 2rem;
+        }
+
+        .footer h2 {
+            color: white;
+            margin-bottom: 1rem;
+        }
+
+        .footer h4 {
+            margin-bottom: 1rem;
+            color: #ffffff;
+        }
+
+        .footer p {
+            font-size: 0.9rem;
+            line-height: 1.6;
+            color: #cbd5e1;
+        }
+
+        .footer a {
+            display: block;
+            color: #cbd5e1;
+            text-decoration: none;
+            margin-bottom: 0.6rem;
+            font-size: 0.9rem;
+            transition: 0.3s ease;
+        }
+
+        .footer a:hover {
+            color: #00c6ff;
+            transform: translateX(4px);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            margin-top: 2.5rem;
+            padding-top: 1.2rem;
+            text-align: center;
+            font-size: 0.85rem;
+            color: #94a3b8;
+        }
+
+        .footer {
+            animation: fadeUp 0.6s ease forwards;
+        }
+
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        body.dark .footer {
+            background: #020617;
+        }
+
+        body.dark .footer a:hover {
+            color: #38bdf8;
+        }
+
+
+        .links a {
+            display: block;
+            color: #cbd5e1;
+            text-decoration: none;
+            margin-bottom: 0.6rem;
+            font-size: 0.9rem;
+            transition: 0.3s ease;
+        }
+
+        .links a:hover {
+            color: #00c6ff;
+            transform: translateX(4px);
+        }
+
+    </style>
+</head>
+<body>
+    <header class="page-header">
+        <h1>Expense Tracker Security & Trust</h1>
+    </header>
+
+    <main class="trust-container">
+        <section class="trust-card">
+            <h2>Our Commitment</h2>
+            <p>We prioritize your safety by using industry‑standard encryption, secure authentication,
+               and role‑based access control. Admins have oversight, while normal users are shielded
+               from sensitive tools.</p>
+        </section>
+
+        <section class="trust-card">
+            <h2>Transparency</h2>
+            <p>Every admin action is logged in our audit system for accountability. This ensures
+               that all operations are traceable and trustworthy.</p>
+        </section>
+
+        <section class="trust-card">
+            <h2>Data Protection</h2>
+            <p>Your personal and financial data is stored securely, with strict access policies
+               and continuous monitoring to prevent unauthorized use.</p>
+        </section>
+
+        <section class="trust-card">
+            <h2>Compliance</h2>
+            <p>We adhere to global data protection standards (GDPR, CCPA) and follow best practices
+               for secure system design. Your rights to privacy and transparency are respected.</p>
+        </section>
+
+        <section class="trust-card">
+            <h2>User Rights</h2>
+            <p>You have full control over your account, including the ability to update or delete
+               your information. We believe trust comes from empowering users.</p>
+        </section>
+
+        <section class="trust-card">
+            <h2>Support</h2>
+            <p>Our team is available to address any concerns. If you notice unusual activity,
+               you can raise a complaint and it will be handled promptly with full audit tracking.</p>
+        </section>
+    </main>
+
+    <!-- Floating Back to Home button -->
+    <div style="text-align:center;">
+        <a href="file:///E:/Android/IS%20Project/expense_tracker/Frontend/home.html" class="back-link">⬅ Back to Home</a>
+    </div>
+
+    <!-- Footer -->
+    <!-- Footer -->
+  <footer class="footer">
+        <div class="footer-container">
+
+            <!-- Brand -->
+            <div class="footer-brand">
+                <h2>ExpenseTracker</h2>
+                <p>Smart expense management for individuals and SMEs.
+                    Secure, reliable, and built for growth.</p>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="#">Dashboard</a>
+                <a href="#">Reports</a>
+                <a href="#">Categories</a>
+                <a href="#">Support</a>
+            </div>
+
+            <!-- Resources -->
+            <div class="footer-links">
+                <h4>Resources</h4>
+
+                <div class="links">
+                    <a href="security_trust.html">Security & Trust</a>
+                    <a href="privacy_policy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms of Service</a>
+                </div>
+
+            </div>
+
+            <!-- Contact -->
+            <div class="footer-contact">
+                <h4>Contact</h4>
+                <p>Email: support@expensetracker.com</p>
+                <p>Phone: +254 700 000 000</p>
+                <p>Nairobi, Kenya</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy;
+                <?php echo date("Y"); ?> ExpenseTracker. All Rights Reserved.
+            </p>
+        </div>
+    </footer>
+</body>
+</html>
